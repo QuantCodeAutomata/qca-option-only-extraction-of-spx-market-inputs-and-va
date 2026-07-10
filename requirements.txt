@@ -1,0 +1,21 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+requests
+massive
+pytest
+arch
+hmmlearn
+ruptures
+skfolio
+# vectorbt  # comment out if version conflicts arise with pandas/numpy
+ta
+quantstats
+optuna
+xgboost
+lightgbm
+catboost
